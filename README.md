@@ -25,12 +25,16 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 
 **Development**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
@@ -40,21 +44,15 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**SwiftDrop**](https://github.com/Swiftdrop23) | Parcel delivery and courier management system (group project) | React, Node.js, MongoDB |
-| [**Medi-Link**](https://github.com/buddhimabg/Medi-Link) | Telehealth application | React, Node.js, MongoDB |
-| [**CodeAlpha_DockerWebServer**](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer) | Static web server containerized with Docker and Nginx | Docker, Nginx |
-| [**Library-api**](https://github.com/madushika-dilshari/Library-api) | Library management REST API | Java |
+| [**SwiftDrop**](https://github.com/Swiftdrop23/Frontend) · [🌐 Live Demo](https://frontend-rbm7.netlify.app/login) | Parcel delivery and courier management system (group project, 10 members) | React, TypeScript, Netlify, Railway |
+| [**Inquiry Management System**](https://github.com/madushika-dilshari/inquiry-management-system) | Customer inquiry management system | React, Node.js (Express), PostgreSQL |
+| [**Medi-Link**](https://github.com/buddhimabg/Medi-Link) | Telehealth application | TypeScript |
+| [**CodeAlpha Docker Web Server**](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer) | Static web server containerized with Docker and Nginx | Docker, Nginx |
+| [**Portfolio**](https://madushika-dilshari.github.io) | My personal portfolio website | HTML, CSS, JavaScript |
 
 ---
 
 ## 📫 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madushika123)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://madushika-dilshari.github.io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madushikadilshari0121@gmail.com)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madushika-dilshari&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-</p>
+[![Portfolio](https://img
