@@ -16,6 +16,15 @@
 
 ---
 
+## ⚙️ DevOps Highlights
+
+- 🐳 **Docker + CI/CD:** containerized a static site with Nginx and built a GitHub Actions pipeline that builds, tests and publishes the image to Docker Hub ([repo](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer))
+- 🧩 **Docker Compose:** runs a full-stack app (React + Express + PostgreSQL) with one command, using an Nginx reverse proxy and health checks ([repo](https://github.com/madushika-dilshari/inquiry-management-system))
+- ✅ **Continuous integration:** on every pull request, runs backend tests against a PostgreSQL service, frontend lint/test/build, and a Docker Compose smoke test
+- ☁️ **Cloud hosting:** deployed the SwiftDrop frontend on Netlify and the backend on Railway
+
+---
+
 ## 🧰 Tech Stack
 
 **DevOps & Tools**
@@ -45,9 +54,9 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**SwiftDrop**](https://github.com/Swiftdrop23/Frontend) · [🌐 Live Demo](https://frontend-rbm7.netlify.app/login) | Parcel delivery and courier management system (group project, 10 members) | React, TypeScript, Netlify, Railway |
-| [**Inquiry Management System**](https://github.com/madushika-dilshari/inquiry-management-system) | Customer inquiry management system | React, Node.js (Express), PostgreSQL |
+| [**Inquiry Management System**](https://github.com/madushika-dilshari/inquiry-management-system) | Customer inquiry tracking with login, status workflow, Docker Compose setup and CI pipeline | React, Node.js (Express), PostgreSQL, Docker, GitHub Actions |
 | [**Medi-Link**](https://github.com/buddhimabg/Medi-Link) | Telehealth application | TypeScript |
-| [**CodeAlpha Docker Web Server**](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer) | Static web server containerized with Docker and Nginx | Docker, Nginx |
+| [**CodeAlpha Docker Web Server**](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer) | Static web server containerized with Docker and Nginx, published to Docker Hub by a CI/CD pipeline | Docker, Nginx, GitHub Actions |
 | [**Portfolio**](https://madushika-dilshari.github.io) | My personal portfolio website | HTML, CSS, JavaScript |
 
 ---
