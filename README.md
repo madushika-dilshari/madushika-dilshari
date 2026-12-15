@@ -10,7 +10,7 @@
 ## 🙋‍♀️ About Me
 
 - 🎓 Second-year Software Engineering undergraduate at the University of Moratuwa
-- ⚙️ Learning DevOps: containerization, CI/CD pipelines, and cloud deployment
+- ⚙️ Learning DevOps: containerization, CI/CD pipelines, Kubernetes, and cloud deployment
 - 🛠️ Building full-stack applications with the MERN stack
 - 🎯 Goal: to start my career as a DevOps Engineer
 
@@ -20,7 +20,8 @@
 
 - 🐳 **Docker + CI/CD:** containerized a static site with Nginx and built a GitHub Actions pipeline that builds, tests and publishes the image to Docker Hub ([repo](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer))
 - 🧩 **Docker Compose:** runs a full-stack app (React + Express + PostgreSQL) with one command, using an Nginx reverse proxy and health checks ([repo](https://github.com/madushika-dilshari/inquiry-management-system))
-- ✅ **Continuous integration:** on every pull request, runs backend tests against a PostgreSQL service, frontend lint/test/build, and a Docker Compose smoke test
+- ✅ **CI pipeline:** on every pull request, runs backend tests against a PostgreSQL service, frontend lint/test/build, a Docker Compose smoke test, and Kubernetes manifest validation; on `main` it publishes the images to GitHub Container Registry
+- ☸️ **Kubernetes:** wrote the manifests (Deployments, Services, persistent volume, Secret, ConfigMap, health probes) and ran the full stack on a local cluster
 - ☁️ **Cloud hosting:** deployed the SwiftDrop frontend on Netlify and the backend on Railway
 
 ---
@@ -30,6 +31,7 @@
 **DevOps & Tools**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -54,7 +56,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**SwiftDrop**](https://github.com/Swiftdrop23/Frontend) · [🌐 Live Demo](https://frontend-rbm7.netlify.app/login) | Parcel delivery and courier management system (group project, 10 members) | React, TypeScript, Netlify, Railway |
-| [**Inquiry Management System**](https://github.com/madushika-dilshari/inquiry-management-system) | Customer inquiry tracking with login, status workflow, Docker Compose setup and CI pipeline | React, Node.js (Express), PostgreSQL, Docker, GitHub Actions |
+| [**Inquiry Management System**](https://github.com/madushika-dilshari/inquiry-management-system) | Customer inquiry tracking with login and a status workflow. Runs with Docker Compose or on Kubernetes, with a CI pipeline that publishes images to GHCR | React, Node.js (Express), PostgreSQL, Docker, Kubernetes, GitHub Actions |
 | [**Medi-Link**](https://github.com/buddhimabg/Medi-Link) | Telehealth application | TypeScript |
 | [**CodeAlpha Docker Web Server**](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer) | Static web server containerized with Docker and Nginx, published to Docker Hub by a CI/CD pipeline | Docker, Nginx, GitHub Actions |
 | [**Portfolio**](https://madushika-dilshari.github.io) | My personal portfolio website | HTML, CSS, JavaScript |
